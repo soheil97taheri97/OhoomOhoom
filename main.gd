@@ -120,7 +120,7 @@ func _make_forest_background() -> void:
 	# A few layered leafy branches frame the playfield.
 	for i in range(7):
 		var x2: float = -9.0 + float(i) * 3.0
-			var branch := _add_cylinder(self, "BackgroundBranch", Vector3(x2, 7.0, -4.8), 0.13, 4.2, Color(0.34, 0.22, 0.12))
+		var branch := _add_cylinder(self, "BackgroundBranch", Vector3(x2, 7.0, -4.8), 0.13, 4.2, Color(0.34, 0.22, 0.12))
 		branch.rotation.z = 1.12
 		_add_sphere(self, "LeafCluster", Vector3(x2 + 1.0, 7.8, -4.9), Vector3(1.2, 0.55, 0.65), Color(0.17, 0.48, 0.25))
 
