@@ -68,7 +68,7 @@ func _physics_process(delta: float) -> void:
 	bird.velocity.z = 0.0
 	if not bird.is_on_floor():
 		bird.velocity.y -= GRAVITY * delta
-	elif Input.is_key_just_pressed(KEY_SPACE) or Input.is_action_just_pressed("ui_accept"):
+	elif Input.is_action_just_pressed("ui_accept"):
 		bird.velocity.y = JUMP_SPEED
 
 	bird.move_and_slide()
